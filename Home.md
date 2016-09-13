@@ -1,1 +1,1 @@
-Home page
+Welcome to gidopensees wiki!
