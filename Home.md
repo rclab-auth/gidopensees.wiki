@@ -10,7 +10,7 @@ It has been developed in the Lab of R/C and Masonry Structures, School of Civil 
 
 ###**Table of contents**
 
-+ [Reference](/reference) - a description of all available interface features
-+ [Development](/development) - how the interface was made and how to contribute
-+ [Tutorials](/tutorials) - step-by-step model creating and postprocessing
-+ [Examples](/examples) - various models built, analyzed and compared to other solutions
++ [Reference](./reference) - a description of all available interface features
++ [Development](./development) - how the interface was made and how to contribute
++ [Tutorials](./tutorials) - step-by-step model creating and postprocessing
++ [Examples](./examples) - various models built, analyzed and compared to other solutions
