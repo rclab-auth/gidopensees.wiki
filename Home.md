@@ -1,4 +1,4 @@
-![](https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/Logo.png)
+![](gidopensees/wiki/img/Logo.png)
 
 #**Welcome to GiD+OpenSees interface wiki**
 
