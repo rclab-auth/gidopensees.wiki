@@ -12,5 +12,5 @@ The interface currently provides a comprehensive set of **materials and 1D/2D/3D
 
 ###**Table of contents**
 
-+ [Getting Started](./Getting-Started) - Start using the GiD+OpenSees Interface
-+ [Tutorials](./Tutorials) - Video tutorials and model files 
+- [Getting Started](./Getting-Started) - Start using the GiD+OpenSees Interface
+- [Tutorials](./Tutorials) - Video tutorials and model files 
