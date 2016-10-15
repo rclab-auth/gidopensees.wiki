@@ -1,5 +1,3 @@
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/Logo.png]]
-
 #**Tutorials**
 
 ###Elastic Analysis
