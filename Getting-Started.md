@@ -1,5 +1,3 @@
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/Logo.png]]
-
 #**Getting started with GiD+OpenSees Interface**
 
 You can follow these simple steps to start working with GiD+OpenSees Interface :
