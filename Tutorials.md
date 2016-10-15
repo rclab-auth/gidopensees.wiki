@@ -19,7 +19,7 @@
 - **Masonry Structure with Concrete Slab (Elastic, 2D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=-1PycbPd3jc&index=5&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
 	- Model files (v1.4.0)
-- **Structural Steel Beam**
+- **Structural Steel Beam (Elastic, 3D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=ttAqlFEfr9A&index=6&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
 	- Model files (v1.4.0)
 - **Retaining Wall (Elastic, 3D Elements)**
