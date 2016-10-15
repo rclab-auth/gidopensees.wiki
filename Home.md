@@ -10,6 +10,3 @@ The interface currently provides a comprehensive set of **materials and 1D/2D/3D
 
 - [Getting Started](./Getting-Started) - Start using the GiD+OpenSees Interface
 - [Tutorials](./Tutorials) - Video tutorials and model files
-
-
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/Logo.png]] 
