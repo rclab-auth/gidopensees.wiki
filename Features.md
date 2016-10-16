@@ -55,7 +55,7 @@
 		- compatible with all nD materials
 		- use with 3D/3DOF
 
-***Note** : In order to use more than one element type on the same model, all element types should share the same model dimensions (2D/3D) and degrees of freedom (2DOF/3DOF/6DOF), e.g. truss and brick elements.*
+*Note : In order to use more than one element type on the same model, all element types should share the same model dimensions (2D/3D) and degrees of freedom (2DOF/3DOF/6DOF), e.g. truss and brick elements.*
 
 ###Restraints/Constraints
 
