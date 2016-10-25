@@ -21,3 +21,9 @@ You can follow these simple steps to start working with GiD+OpenSees Interface :
 - Select the analysis type and parameters, and execute analysis !
 
 - Go to postprocessing window and see analysis results (displacement, vectors, contours) and create animations as well !
+
+<br>
+
+**GiD+OpenSees Interface looks best with GiD Dark Theme**
+
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/GiDTheme.png]] 
