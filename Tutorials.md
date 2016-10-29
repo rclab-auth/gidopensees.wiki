@@ -10,7 +10,7 @@
 	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Plane%20Frame%20-%20Static%20and%20Modal%20Analysis%20(v1.5.0).zip)
 - **Space Frame - Static and Modal Analysis (Elastic, 1D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=uMrDXUNJu4c&index=3&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
-	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Space%20Frame%20-%20Static%20and%20Modal%20Analysis (v1.5.0).zip)
+	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Space%20Frame%20-%20Static%20and%20Modal%20Analysis%20(v1.5.0).zip)
 - **Tunnel Lining (Elastic, 2D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=1R1fiHQgIi0&index=4&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
 	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Tunnel%20Lining%20(v1.5.0).zip)
