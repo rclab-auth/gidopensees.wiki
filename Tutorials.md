@@ -7,7 +7,7 @@
 	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Tutorial%20-%20Plane%20Truss%20(v1.5.0).zip)
 - **Plane Frame - Static and Modal Analysis (Elastic, 1D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=IOV0IA7jxkE&index=2&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
-	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Plane%20Frame%20-%20Static%20and%20Modal%20Analysis (v1.5.0).zip)
+	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Plane%20Frame%20-%20Static%20and%20Modal%20Analysis%20(v1.5.0).zip)
 - **Space Frame - Static and Modal Analysis (Elastic, 1D Elements)**
  	- [Video tutorial](https://www.youtube.com/watch?v=uMrDXUNJu4c&index=3&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
 	- [Model files (v1.5.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Space%20Frame%20-%20Static%20and%20Modal%20Analysis (v1.5.0).zip)
