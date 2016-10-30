@@ -73,6 +73,7 @@
 - **Forces**
 	- Point forces
 	- Line forces
+	- Line uniform forces
 
 ###Analysis Types
 
