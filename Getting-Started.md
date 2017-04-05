@@ -1,8 +1,8 @@
-#**Getting started with GiD+OpenSees Interface**
+# Getting started with GiD+OpenSees Interface
 
 You can follow these simple steps to start working with GiD+OpenSees Interface :
 
-###Installation
+### Installation
 
 - Download [OpenSees](http://opensees.berkeley.edu/OpenSees/user/download.php) and the associated [tcl/tk](http://downloads.activestate.com/ActiveTcl/releases/) framework. Install tcl framework and copy **OpenSees.exe** in any folder (recommended : C:\OpenSees).
 
@@ -10,7 +10,7 @@ You can follow these simple steps to start working with GiD+OpenSees Interface :
 
 - Download latest [GiD+OpenSees Interface](https://github.com/rclab-auth/gidopensees/releases) and install. During installation select the folder where OpenSees.exe was previously installed. If there are more than one GiD versions installed, the OpenSees problemtype is installed on the latest GiD version.
 
-###Use
+### Use
 
 - In GiD, select **Data &rarr; Problem type &rarr; OpenSees**. The side toolbar appears and you're up and ready to go ! Please note that  if you open a model built in a previous problemtype version, it is prompted to **transform** the model to the new version.
 
