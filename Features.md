@@ -20,7 +20,7 @@
 	- Plate Fiber
 	- Elastic Membrane Plate
 
-###Elements
+### Elements
 
 - **ZeroLength Elements**
 - **Truss Elements**
@@ -57,7 +57,7 @@
 
 *Note : In order to use more than one element type on the same model, all element types should share the same model dimensions (2D/3D) and degrees of freedom (2DOF/3DOF/6DOF), e.g. truss and brick elements.*
 
-###Restraints/Constraints
+### Restraints/Constraints
 
 - **Restraints**
 	- Fix on nodes
@@ -68,14 +68,14 @@
 	- Body constraints (equalDOF) on lines
 	- Rigid diaphragm
 
-###Loads
+### Loads
 
 - **Forces**
 	- Point forces
 	- Line forces
 	- Line uniform forces
 
-###Analysis Types
+### Analysis Types
 
 - **Eigenvalue (using point masses)**
 - **Linear Static**
