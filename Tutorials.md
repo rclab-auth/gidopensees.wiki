@@ -1,6 +1,6 @@
-#**Tutorials**
+# Tutorials
 
-###Elastic Analysis
+### Elastic Analysis
 
 - **Plane Truss (Elastic, 1D Elements)**
 	- [Video tutorial](https://www.youtube.com/watch?v=8TqTgitJp0s&index=1&list=PLy36D5yzeU1fE0S0osYO5zLVS8JQ6tvEF)
