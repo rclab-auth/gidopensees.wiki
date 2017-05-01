@@ -12,4 +12,4 @@ The interface currently provides a comprehensive set of **materials and 1D/2D/3D
 
 - [Getting Started](./Getting-Started) - Start using the GiD+OpenSees Interface
 - [Features](./Features) - What is included in the latest version
-- [Examples](./Examples) - Video tutorials end examples
+- [Examples](./Examples) - Various examples and video tutorials
