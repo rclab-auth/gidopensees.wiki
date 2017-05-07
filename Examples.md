@@ -9,9 +9,9 @@
 - **Plane Frame - Dynamic Analysis**
 	- [Model files (v2.0.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Plane%20Frame%20on%20Elastic%20Soil%20-%20Dynamic%20Analysis%20(v2.0.0).zip)
 - **Plane Frame - Dynamic Analysis**
-	- [Model files (v2.0.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example20-%20Plane%20Frame%20on%20Elastic%20Soil%20-%20Pushover%20Analysis%20(v2.0.0).zip)%
+	- [Model files (v2.0.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Plane%20Frame%20on%20Elastic%20Soil%20-%20Pushover%20Analysis%20(v2.0.0).zip)%
 - **Bridge - Dynamic Analysis - Multi-Support Excitation**
-	- [Model files (v2.0.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%-%Bridge%-%Dynamic%Analysis%-%Multi-Support%Excitation%(v2.0.0).zip)
+	- [Model files (v2.0.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Bridge%20-%20Dynamic%20Analysis%20-%20Multi-Support%20Excitation%20(v2.0.0).zip)
 
 ### Linear Analysis
 
