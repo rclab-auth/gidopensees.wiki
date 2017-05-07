@@ -4,7 +4,7 @@
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/img/Logo.png]] 
 
-The interface currently provides a comprehensive set of **materials and 1D/2D/3D elements for linear and nonlinear static analysis** and will be subsequently extended to time-history analysis as well.
+The interface currently provides a comprehensive set of **materials and 1D / 2D / 3D elements for linear / nonlinear static and dynamic analysis**. It can also manage **multiple model domains** (sets of elements with different number of DOFs), for easy modeling of soil-structure interaction (SSI) problems.
 
 ---
 
