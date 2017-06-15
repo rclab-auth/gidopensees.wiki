@@ -6,8 +6,6 @@
 	- Elastic
 	- Elastic Perfectly Plastic
 	- Elastic Perfectly Plastic with Gap
-	- Parallel 
-	- Series
 - **Uniaxial Steel Materials**
 	- Steel01
 	- Reinforcing Steel
@@ -18,6 +16,7 @@
 	- Concrete06
 - **Other Uniaxial Materials**
 	- Viscous
+	- Hysteretic
 - **Multidimensional (nD) Materials**
 	- Elastic Isotropic
 	- Elastic Orthotropic
@@ -29,6 +28,10 @@
 	- Fiber
 	- Plate Fiber
 	- Elastic Membrane Plate
+- **Combined Materials**
+ 	- Parallel 
+	- Series
+	- Section Aggregator
 
 ### Elements
 
@@ -52,7 +55,7 @@
 		- compatible with all nD materials
 	- Quadrilaterals (Quad)
 		- compatible with all nD materials
-	- Shell
+	- Shell(MITC4)
 		- compatible with all nD materials
 - **Solid Elements**
 	- Standard Brick Element (stdBrick)
@@ -61,9 +64,9 @@
 ### Restraints/Constraints
 
 - **Restraints**
-	- Fix on nodes
-	- Fix on line nodes
-	- Fix on surface nodes
+	- On single nodes
+	- On line nodes
+	- On surface nodes
 - **Constraints**
 	- Body constraints (equalDOF) on nodes
 	- Body constraints (equalDOF) on line nodes
@@ -72,35 +75,33 @@
 ### Loads
 
 - **Forces**
-	- Point forces
-	- Line forces
-	- Line uniform forces
-	- Surface forces
+	- On single nodes
+	- On line nodes
+	- On surface nodes
+	- Uniform forces on frame elements
+- **Displacements**
+	- On single nodes
 - **Ground motion**
-	- Ground motion from record
-	- Sine ground motion
+	- Ground motion from record on single nodes
+	- Sine ground motion on single nodes
 
 ### Mass
 
 - **Masses**
-	- Point masses
-	- Line masses
-	- Surface masses
+	- On single nodes
+	- On line nodes
+	- On surface nodes
 
 ### Damping
 
-- **Global rayleigh damping**
+- **Global Rayleigh damping**
 - **Rayleigh damping on specific regions**
-	- Rayleigh damping on nodes including all elements of which all nodes 
-	- Rayleigh damping on elements including all the connected elements
-
-### Records
-
-- **Records dialog window**
+	- Rayleigh damping on nodes
+	- Rayleigh damping on elements 
 
 ### Analysis Types
 
-- **Eigenvalue (using point masses)**
+- **Eigenvalue**
 - **Linear Static**
 - **Nonlinear Static (Pushover)**
 	- Load control
