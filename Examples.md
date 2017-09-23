@@ -3,9 +3,7 @@
 ### Nonlinear Analysis
 
 - **Plane Frame on Elastic Soil - Dynamic Analysis**
-	- [Model files (v
-	- 
-	- 2.1.1)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Plane%20Frame%20-%20Dynamic%20Analysis%20(v2.1.1).zip)
+	- [Model files (v2.1.1)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Plane%20Frame%20-%20Dynamic%20Analysis%20(v2.1.1).zip)
 - **Plane Frame on Elastic Soil - Pushover Analysis**
 	- [Model files (v2.1.1)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/examples/Example%20-%20Plane%20Frame%20-%20Pushover%20Analysis%20(v2.1.1).zip)
 - **Plane Frame - Dynamic Analysis**
