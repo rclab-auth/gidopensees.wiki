@@ -22,4 +22,4 @@
 
 ##
 
-*The above verification examples were based on the [SeismoStruct 2016 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from [SeismoStruct](http://www.seismosoft.com/seismostruct) software.*
+*The above verification examples were based on the [SeismoStruct 2016 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from the [SeismoStruct](http://www.seismosoft.com/seismostruct) software.*
