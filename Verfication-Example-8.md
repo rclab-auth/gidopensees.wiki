@@ -1,4 +1,4 @@
-###**Example 8–Two-dimensional frame with static and dynamic loads**###
+## Two-dimensional frame with static and dynamic loads
 
 ***Description***
 
