@@ -16,7 +16,6 @@ A one-storey, one-bay rigid frame is subjected to a uniform vertical load across
 
 ***Section Properties:***
 
-
 A = 0.0058 m<sup>2</sup>
 
 I22 = 4.579e-5 m<sup>4</sup>
@@ -24,7 +23,6 @@ I22 = 4.579e-5 m<sup>4</sup>
 I33 = 1.544e-5 m<sup>4</sup>
 
 J = 2.231e-7 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -36,21 +34,18 @@ A uniformly distributed load is applied on frame elements 3 and 4 as element per
 
 Static analysis (with geometric nonlinearities disabled) 
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 1. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 1**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Output Parameter                | OpenSees+GiD | SeismoStruct 2016
 -------------                   | -------------| -------------
 U<sub>x,</sub><sub>5</sub> [m]  | -0.069081    | -0.069373
 
-## 
+##
+
 *Fani Derveni, Vassilis K. Papanikolaou* 
-
-
-
   
 
