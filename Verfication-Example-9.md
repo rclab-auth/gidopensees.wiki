@@ -1,4 +1,4 @@
-###**Example 9–Large axial displacements**###
+## Large axial displacements
 
 ***Description***
 
