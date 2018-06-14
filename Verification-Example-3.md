@@ -1,4 +1,4 @@
-## Displacement Loading
+## Displacement loading
 
 ***Description***
 
