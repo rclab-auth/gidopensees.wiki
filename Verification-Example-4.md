@@ -1,4 +1,4 @@
-### Example 4–Moment/Forces Releases
+## Moment/Forces Releases
 
 ***Description***
 
