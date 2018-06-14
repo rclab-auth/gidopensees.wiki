@@ -59,8 +59,6 @@ Static pushover analysis.
 
 The most significant results are compared in the table below: 
 
-***Comparison between OpenSees+GiD and SeismoStruct results***
-
 Model         | Output Parameter              | OpenSees+GiD | SeismoStruct 2016
 ------------- | ---------------               | -------------| ---------------
 A (4 el.)     | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
