@@ -1,4 +1,4 @@
-## Moment/Forces Releases
+## Moment/forces releases
 
 ***Description***
 
