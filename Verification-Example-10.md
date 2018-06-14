@@ -11,7 +11,7 @@ The resulting vertical and horizontal displacements of the top of the column and
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/756HXbV.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig20.png]]
 
 ***Material Properties:***
 
@@ -44,13 +44,13 @@ The base node is fully restrained.
 
 The FE model is presented below:
 
-![](https://i.imgur.com/SddKtMS.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21.png]]
 **Model A (4 elements)**
 
-![](https://i.imgur.com/3iFDqyz.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig22.png]]
 **Model B (16 elements)**
 
-![](https://i.imgur.com/L072qGn.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig23.png]]
 **Model C (64 elements)**
 
 
