@@ -1,4 +1,6 @@
-# Verification Examples
+### Verification Examples
+
+##
 
 *Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA*
 
