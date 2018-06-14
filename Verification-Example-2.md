@@ -5,7 +5,6 @@
 A three-element frame is subjected to five load cases with various types of load (distributed and concentrated). Five different models have been created, one for each load case.
 The resulting displacements at specified joints obtained with the FE analysis program OpenSees+GiD are compared with SeismoStruct results. The FE models lie in the X-Y plane.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig3.png]]
@@ -19,7 +18,6 @@ E = 24.81989 GPa
 A = 0.0929 m<sup>2</sup> 
                                   
 I = 7.1925e-4 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -54,17 +52,15 @@ The FE models are shown below:
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4e.png]]
 **Load Case 5**
 
-
 ***Analysis Type***
 
 Static analysis (with geometric nonlinearities disabled) 
-
 
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 2. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 2**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Load Case         | Output Parameter                 | OpenSees+GiD | SeismoStruct 2016
 -------------     | -------------------              | -------------| ---------------
@@ -74,10 +70,6 @@ Case 3            | U<sub>x,</sub><sub>2</sub> [m]   | 0.000190     | 0.000171
 Case 4            | U<sub>y,</sub><sub>3</sub> [m]   | -0.008491    | -0.007526
 Case 5            | U<sub>x,</sub><sub>2</sub> [m]   | 0.006684     | 0.007137
 
-
 ##
+
 *Fani Derveni, Vassilis K. Papanikolaou*
-
-  
-  
-
