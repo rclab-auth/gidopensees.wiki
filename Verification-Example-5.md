@@ -6,7 +6,7 @@ This example describes how to model the partial fixity end releases in OpenSees+
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/Tfi2SGd.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig9.png]]
 
 ***Material Properties:***
 
@@ -30,7 +30,7 @@ The partial fixity moment and shear springs are modelled by using a link element
 
 The FE model is shown below: 
 
-![](https://i.imgur.com/tEdcduI.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig10.png]]
  
 ***Analysis Type***
 
