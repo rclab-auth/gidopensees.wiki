@@ -3,7 +3,7 @@
 ### Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA
 ### Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece
 
-*Table of Contents*
+**Table of Contents
 
 1. [Example 1–Bending and axial deformations in a rigid frame](./Verification-Example-1)
 2. [Example 2–General Loading (Load case 1,2,3,4,5)](./Verification-Example-2)
@@ -19,4 +19,4 @@
 
 ##
 
-The above verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from SeismiStruct 6.0 software.
+*The above verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from SeismiStruct 6.0 software.
