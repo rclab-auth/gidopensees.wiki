@@ -1,4 +1,4 @@
-###**Example 3–Displacement Loading**###
+### Displacement Loading
 
 ***Description***
 
