@@ -1,4 +1,4 @@
-###**Example 1–Bending and axial deformations in a rigid frame**###
+###Bending and axial deformations in a rigid frame
 
 ***Description***
 
