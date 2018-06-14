@@ -19,4 +19,4 @@
 
 ##
 
-Verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf)
+The above verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from SeismiStruct 6.0 software.
