@@ -1,4 +1,4 @@
-## Bathe and Wilson Eigenvalue Problem
+## Bathe and Wilson eigenvalue problem
 
 ***Description***
 
