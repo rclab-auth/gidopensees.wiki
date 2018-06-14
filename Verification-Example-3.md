@@ -8,7 +8,7 @@ The results obtained with the FE analysis program OpenSees+GiD at specified join
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/AkrglkP.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig5.png]]
 
 
 ***Material Properties:***
