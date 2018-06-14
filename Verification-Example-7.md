@@ -1,4 +1,4 @@
-## Eigenvalue analysis of a three-dimensional frame with rigid floor diaphragm
+## Eigenvalue analysis of a 3D frame with rigid floor diaphragm
 
 ***Description***
 
