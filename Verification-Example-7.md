@@ -12,7 +12,7 @@ The OpenSees+GiD  results are compared with Seismostruct results. The FE model l
 
 ***Material Properties:***
 
-E = 16.757256 GPa (col) 
+E = 16.757256 GPa (column) 
 
 E = 23.938937 GPa (beam) 
 
