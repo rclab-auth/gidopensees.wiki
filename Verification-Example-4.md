@@ -7,7 +7,7 @@ This example describes how to model the end releases in OpenSees+GiD. Three iden
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/f70ucVn.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig7.png]]
 
 ***Material Properties:***
 
@@ -37,13 +37,13 @@ Node 1 is fully restrained, whereas node 4 is restrained in Y, Z, RX and RY.
 
 The FE models are shown below: 
 
-![](https://i.imgur.com/5LlwpSA.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig8a.png]]
 **Model A**
 
-![](https://i.imgur.com/ToVLbKF.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig8b.png]]
 **Model B**
 
-![](https://i.imgur.com/kO6daPI.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig8c.png]]
 **Model C**
  
 
