@@ -25,7 +25,7 @@
 
 10. [Example 10–Large bending displacements (Model A,B,C)](./Verification-Example-10)
 
-11. [Imperial to metric conversion table](./Verification-Example-11)
+11. [Imperial to metric conversion table](./Conversion-Table)
 
 ##
 This is a link with access to [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf), which is used for the comparison between OpenSees+GiD and SeismoStruct 2016 results.
