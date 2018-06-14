@@ -1,4 +1,4 @@
-## Bending and axial deformations in a rigid frame
+## Bending and axial deformations of a rigid frame
 
 ***Description***
 
