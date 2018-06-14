@@ -6,8 +6,7 @@
 
 #
 
-### Table of Contents
-
+## Table of Contents
 
 [Example 1 – Bending and axial deformations in a rigid frame](./Verification-Example-1)
 
