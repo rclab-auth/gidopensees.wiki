@@ -1,6 +1,6 @@
 # Verification Examples
 Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA
-*Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece*
+Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece
 #
 ### Table of Contents
 1. [Example 1–Bending and axial deformations in a rigid frame](./Verification-Example-1)
