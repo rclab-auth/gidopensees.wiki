@@ -18,7 +18,7 @@
 - [Example 8 – Two-dimensional frame with static and dynamic loads (Model A,B,C)](./Verification-Example-8)
 - [Example 9 – Large axial displacements](./Verification-Example-9)
 - [Example 10 – Large bending displacements (Model A,B,C)](./Verification-Example-10)
-- [Imperial to metric conversion table](./Imperial-to-metric-conversion-table)
+- [Imperial to Metric Conversion Table](./Imperial-to-metric-conversion-table)
 
 #
 
