@@ -44,13 +44,13 @@ The base node is fully restrained.
 
 The FE model is presented below:
 
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21.png]]
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21a.png]]
 **Model A (4 elements)**
 
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig22.png]]
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21b.png]]
 **Model B (16 elements)**
 
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig23.png]]
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21c.png]]
 **Model C (64 elements)**
 
 
