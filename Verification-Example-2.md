@@ -8,7 +8,7 @@ The resulting displacements at specified joints obtained with the FE analysis pr
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/zkoY55U.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig3.png]]
 
 ***Material Properties:***
 
@@ -39,19 +39,19 @@ Uniformly distributed load on frame elements 1 and 2 in frame local direction (i
 
 The FE models are shown below:
 
-![](https://i.imgur.com/N6OYD5F.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4a.png]]
 **Load Case 1**
 
-![](https://i.imgur.com/ItnpIrQ.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4b.png]]
 **Load Case 2**
 
-![](https://i.imgur.com/wAzus71.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4c.png]]
 **Load Case 3**
 
-![](https://i.imgur.com/9eLFrCR.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4d.png]]
 **Load Case 4**
 
-![](https://i.imgur.com/BsQ9U3a.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig4e.png]]
 **Load Case 5**
 
 
