@@ -6,7 +6,6 @@ A two-storey, two- bay, three-dimensional frame structure is analyzed for its fo
  
 The OpenSees+GiD  results are compared with Seismostruct results. The FE model lies in the X-Y-Z space.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig13.png]]
@@ -17,13 +16,11 @@ E = 16.757256 GPa (col)
 
 E = 23.938937 GPa (beam) 
 
- 
 ***Column Properties:***
 
 A = 0.3716 m<sup>2</sup>
 
 I22 = I33 = 0.010789 m<sup>4</sup> 
-
 
 ***Beam Properties:***
 
@@ -32,7 +29,6 @@ A = 0.4645 m<sup>2</sup>
 I22 = 0.02253 m<sup>4</sup> 
 
 I33 = 0.01381 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -46,12 +42,11 @@ The FE model is presented below:
 
 Eigenvalue analysis 
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 7. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 7**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
 ---------------------                              | -------------| -------------
@@ -61,7 +56,5 @@ Period T<sub>3</sub> [sec] (3<sup>rd</sup> mode)   | 0.0759       | 0.0733
 Period T<sub>4</sub> [sec] (4<sup>th</sup> mode)   | 0.0741       | 0.0720
 
 ##
-*Fani Derveni, Vassilis K. Papanikolaou*
-  
-  
 
+*Fani Derveni, Vassilis K. Papanikolaou*
