@@ -9,7 +9,7 @@ The resulting vertical support reaction at joint 1 obtained with the FE analysis
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/o4Ni0z7.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig18.png]]
 
 ***Material Properties:***
 
@@ -30,7 +30,7 @@ The load P is defined as a permanent displacement load, applied at joint 2 in th
 
 The FE model is presented below:
 
-![](https://i.imgur.com/qNfp2aD.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig19.png]]
 
 ***Analysis Type***
 
