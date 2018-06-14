@@ -7,7 +7,6 @@
 #
 
 ### Table of Contents
-
 1. [Example 1–Bending and axial deformations in a rigid frame](./Verification-Example-1)
 2. [Example 2–General Loading (Load case 1,2,3,4,5)](./Verification-Example-2)
 3. [Example 3–Displacement Loading (Model A,B,C,D)](./Verification-Example-3)
@@ -19,7 +18,5 @@
 9. [Example 9–Large axial displacements](./Verification-Example-9)
 10. [Example 10–Large bending displacements (Model A,B,C)](./Verification-Example-10)
 11. [Imperial to metric conversion table](./Imperial-to-metric-conversion-table)
-
-##
-
+#
 *The above verification examples were based on the [SeismoStruct 2016 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from the [SeismoStruct](http://www.seismosoft.com/seismostruct) software.*
