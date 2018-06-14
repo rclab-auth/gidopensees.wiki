@@ -1,4 +1,4 @@
-###**Example 5–Partial fixity end Releases**###
+## Partial fixity end Releases
 
 ***Description***
 
