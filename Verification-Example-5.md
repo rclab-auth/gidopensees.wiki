@@ -14,7 +14,6 @@ E = 29.783868 GPa
 
 G = 12.409945 GPa
  
-
 ***Section Properties:***
 
 A = 0.3048 m<sup>2</sup>
@@ -22,7 +21,6 @@ A = 0.3048 m<sup>2</sup>
 I = 0.01686 m<sup>4</sup>
 
 Note: An element distributed load equal to 16.41  kN/m is applied on the members
-
 
 ***Modeling and Loading***
 
@@ -36,20 +34,16 @@ The FE model is shown below:
 
 Static analysis (with geometric nonlinearities disabled) 
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 5. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 5**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Output Parameter                        | OpenSees+GiD | SeismoStruct 2016
 ------------------                      | -------------| -------------
 U<sub>y,</sub><sub>2</sub> [m]          | -0.02029     | -0.02029
 
-
 ##
-*Fani Derveni, Vassilis K. Papanikolaou*
-  
-  
 
+*Fani Derveni, Vassilis K. Papanikolaou*
