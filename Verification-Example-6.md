@@ -6,23 +6,19 @@ A ten bay, nine storey, two dimensional frame structure solved in Bathe and Wils
 
 The results obtained with the FE analysis program OpenSees+GiD are compared with Seismostruct results. The FE model is in the X-Y plane.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig1.png]]
-
 
 ***Material Properties:***
 
 E = 20.6832410 GPa 
  
-
 ***Section Properties:***
 
 A = 0.279 m<sup>2</sup>
 
 I = 0.008631 m<sup>4</sup> 
-
 
 ***Modeling and Loading***
 
@@ -38,12 +34,11 @@ The FE model is presented below:
 
 Eigenvalue analysis 
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 6. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 6**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
 -------------------                                | -------------| -------------
@@ -52,7 +47,6 @@ Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 2.672653     | 2.672618
 Period T<sub>3</sub> [sec] (3<sup>rd</sup> mode)   | 1.543156     | 1.541584
 
 ##
-*Fani Derveni, Vassilis K. Papanikolaou*
 
-  
+*Fani Derveni, Vassilis K. Papanikolaou*
 
