@@ -6,7 +6,7 @@ A seven-storey, two-dimensional frame is subjected to earthquake loads. After th
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/6hA0p1l.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig15.png]]
 
 ***Material Properties:***
 
