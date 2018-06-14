@@ -1,4 +1,4 @@
-## Partial fixity end Releases
+## Partial fixity end releases
 
 ***Description***
 
