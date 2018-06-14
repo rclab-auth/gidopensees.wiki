@@ -8,7 +8,6 @@ Three different models have been built for this example. The models are identica
 
 The resulting vertical and horizontal displacements of the top of the column and the moment required to have the desired deflected shape obtained with the FE analysis program OpenSees+GiD are compared with SeismoStruct results. The model is in the X-Y plane.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig20.png]]
@@ -26,7 +25,6 @@ I22 = 4.703e-6 m<sup>4</sup>
 I33= 1.607e-6 m<sup>4</sup>
 
 J= 6.285e-8 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -53,17 +51,15 @@ The FE model is presented below:
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21c.png]]
 **Model C (64 elements)**
 
-
 ***Analysis Type***
 
 Static pushover analysis.
-
 
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 10. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 10**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Model         | Output Parameter              | OpenSees+GiD | SeismoStruct 2016
 ------------- | ---------------               | -------------| ---------------
@@ -78,7 +74,5 @@ C (64 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
 C (64 el.)    | Moment [kNm]                  | 1236         | 1163
 
 ##
-*Fani Derveni, Vassilis K. Papanikolaou*
-  
-  
 
+*Fani Derveni, Vassilis K. Papanikolaou*
