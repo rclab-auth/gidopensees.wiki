@@ -6,7 +6,6 @@ A three-hinged arch is subjected to a pseudo-static vertical load P (displacemen
 
 The resulting vertical support reaction at joint 1 obtained with the FE analysis program SeismoStruct is compared with independent results. The model lies in the X-Z plane.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig18.png]]
@@ -20,7 +19,6 @@ E = 199.938 GPa
 A = 0.017 m<sup>2</sup>
 
 I = 4.158e-4 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -36,18 +34,18 @@ The FE model is presented below:
 
 Static analysis (non-variable load).
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 9. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 9**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Output Parameter                  | OpenSees+GiD | SeismoStruct 2016
 ---------------                  | -------------| -------------
 U<sub>y,</sub><sub>1</sub> [kN]  | 15449         | 15556
 
 ##
+
 *Fani Derveni, Vassilis K. Papanikolaou*
 
 
