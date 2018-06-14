@@ -6,7 +6,7 @@ A one-storey, one-bay rigid frame is subjected to a uniform vertical load across
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/DyUcNqr.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig1.png]]
 
 ***Material Properties:***
 
