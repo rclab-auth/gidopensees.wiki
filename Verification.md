@@ -15,7 +15,7 @@
 - [Example 5 – Partial fixity end releases](./Verification-Example-5)
 - [Example 6 – Bathe and Wilson eigenvalue problem](./Verification-Example-6)
 - [Example 7 – Eigenvalue analysis of a 3D frame with rigid floor diaphragm](./Verification-Example-7)
-- [Example 8 – Two-dimensional frame with static and dynamic loads (Model A,B,C)](./Verification-Example-8)
+- [Example 8 – Two-dimensional frame with static and dynamic loads (models A,B,C)](./Verification-Example-8)
 - [Example 9 – Large axial displacements](./Verification-Example-9)
 - [Example 10 – Large bending displacements (models A,B,C)](./Verification-Example-10)
 - [Imperial to Metric conversion table](./Imperial-to-metric-conversion-table)
