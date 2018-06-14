@@ -30,7 +30,7 @@ J = 2.231e-7 m<sup>4</sup>
 
 A uniformly distributed load is applied on frame elements 3 and 4 as element permanent forces in the Z direction (F<sub>y</sub> = -17.512 kN/m)
 
-![](https://i.imgur.com/lhvUIcw.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig2.png]]
 
 ***Analysis Type***
 
