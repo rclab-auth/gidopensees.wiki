@@ -1,4 +1,4 @@
-###**Example 2–General Loading**###
+### General Loading
 
 ***Description***
 
