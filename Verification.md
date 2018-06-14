@@ -1,7 +1,7 @@
 # Verification Examples
 
-### Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA
-### Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece
+_### Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA_
+_### Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece_
 
 **Table of Contents**
 
