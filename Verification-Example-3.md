@@ -5,11 +5,9 @@
 This example tests OpenSees+GiD for settlement and rotation of normal supports and spring supports on a portal frame. Four different models have been created. The models are identical, except for the loading and the support condition at joint 4. 
 The results obtained with the FE analysis program OpenSees+GiD at specified joints and in each model are compared with Seismostuct results. The FE models lie in the X-Y plane.
 
-
 ***Geometry and Properties***
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig5.png]]
-
 
 ***Material Properties:***
 
@@ -20,7 +18,6 @@ E = 199.938 GPa
 A = 0.0929 m<sup>2</sup> 
                                   
 I = 7.19248e-4 m<sup>4</sup>
-
 
 ***Modeling and Loading***
 
@@ -62,12 +59,11 @@ The FE models are shown below:
 
 Static analysis (with geometric nonlinearities disabled) 
 
-
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
 
-**Table 3. Comparison between OpenSees+GiD and SeismoStruct results for EXAMPLE 3**
+***Comparison between OpenSees+GiD and SeismoStruct results***
 
 Model         | Output Parameter                   | OpenSees+GiD | SeismoStruct 2016
 ------------- | --------------------               | -------------| ---------------
@@ -81,7 +77,6 @@ D             | M<sub>z,</sub><sub>1</sub> [kNm]   | 53.482       | 53.495
 D             | R<sub>z,</sub><sub>4</sub> [rad]   | 0.00408      | 0.00408
  
 ##
+
 *Fani Derveni, Vassilis K. Papanikolaou*
-  
-  
 
