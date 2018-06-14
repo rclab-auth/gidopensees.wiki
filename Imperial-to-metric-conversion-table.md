@@ -16,8 +16,8 @@ Imperial Units                   | Metric Units
 1 kip/in<sup>2</sup>             | 0.0068944 GPa
 1 kip/ft<sup>2</sup>             | 4.7878e-5 GPa
 
-
 ##
+
 *Fani Derveni, Vassilis K. Papanikolaou*
   
   
