@@ -1,4 +1,4 @@
-###**Example 7–Eigenvalue analysis of a three-dimensional frame with rigid floor diaphragm**###
+## Eigenvalue analysis of a three-dimensional frame with rigid floor diaphragm
 
 ***Description***
 
