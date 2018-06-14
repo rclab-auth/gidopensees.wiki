@@ -84,15 +84,15 @@ In model C a time-history curve (El Centro accelerogram) is loaded in the “Tim
  
 A mass proportional damping coefficient of 0.3686 and a stiffness proportional coefficient of 0.005127 are defined in the “Project settings” panel. These coefficients are calculated by assuming 5% damping for the first two modes.
 
-![](https://i.imgur.com/ccSA28h.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig16.png]]
 
-![](https://i.imgur.com/N8eocRK.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig17a.png]]
 **Model A**
 
-![](https://i.imgur.com/NGpLH1h.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig17b.png]]
 **Model B**
 
-![](https://i.imgur.com/1WveFAy.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig17c.png]]
 **Model C**
 
 ***Analysis Type***
