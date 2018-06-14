@@ -1,4 +1,4 @@
-###**Example 10–Large bending displacements**###
+## Large bending displacements
 
 ***Description***
 
