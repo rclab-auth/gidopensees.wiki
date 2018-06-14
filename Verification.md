@@ -1,7 +1,7 @@
 # Verification Examples
 
-_### Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA_
-_### Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece_
+_ Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA_
+_ Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece_
 
 **Table of Contents**
 
@@ -19,4 +19,4 @@ _### Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thes
 
 ##
 
-*The above verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from SeismoStruct 6.0 software.*
+_The above verification examples were based on the [SeismoStruct v6.0 - Verification Report](http://www.seismosoft.com/Public/EditorUpload/Documents/SeismoStruct%202016%20Verification%20Report.pdf) and compared against results from SeismoStruct 6.0 software._
