@@ -1,4 +1,4 @@
-###**Example 6–Bathe and Wilson Eigenvalue Problem**###
+## Example 6–Bathe and Wilson Eigenvalue Problem
 
 ***Description***
 
