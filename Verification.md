@@ -1,9 +1,10 @@
-# Numerical validation of the open source finite element software OpenSees by connecting its text-only environment to the full pre/post processing graphical interface GiD #
+# Verification Examples
 ---
-## Fani Derveni, Vassilis K. Papanikolaou ##
+## Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA
+## Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece
 
 
-###**Table of Contents**###
+**Table of Contents**
 
 1. [Example 1–Bending and axial deformations in a rigid frame](./Verification-Example-1)
 
