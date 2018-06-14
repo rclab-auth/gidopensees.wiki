@@ -38,8 +38,6 @@ Static analysis (with geometric nonlinearities disabled)
 
 The most significant results are compared in the table below: 
 
-***Comparison between OpenSees+GiD and SeismoStruct results***
-
 Output Parameter                | OpenSees+GiD | SeismoStruct 2016
 -------------                   | -------------| -------------
 U<sub>x,</sub><sub>5</sub> [m]  | -0.069081    | -0.069373
