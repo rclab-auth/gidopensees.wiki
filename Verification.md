@@ -4,9 +4,9 @@
 
 *Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece*
 
-#
+---
 
-## Table of Contents
+### Table of Contents
 
 - [Example 1 – Bending and axial deformations in a rigid frame](./Verification-Example-1)
 - [Example 2 – General Loading (Load case 1,2,3,4,5)](./Verification-Example-2)
