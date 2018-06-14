@@ -1,6 +1,6 @@
 # Verification Examples
 
-*Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA*/
+*Fani Derveni, PhD Student, University of Massachusetts, Amherst, USA*\n
 *Vassilis K. Papanikolaou, Assistant Professor, Aristotle University of Thessaloniki, Greece*
 
 ##
