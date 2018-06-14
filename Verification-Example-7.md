@@ -9,7 +9,7 @@ The OpenSees+GiD  results are compared with Seismostruct results. The FE model l
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/6J2cfGp.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig13.png]]
 
 ***Material Properties:***
 
@@ -40,7 +40,7 @@ A lumped mass is applied to joints 28 and 29 with a value of 90.64111 ton in the
 
 The FE model is presented below:
 
-![](https://i.imgur.com/n4wnVPD.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig14.png]]
 
 ***Analysis Type***
 
