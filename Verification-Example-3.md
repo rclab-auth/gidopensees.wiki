@@ -46,16 +46,16 @@ In particular, a translational spring is introduced in Model B by using a link e
 
 The FE models are shown below: 
 
-![](https://i.imgur.com/pxaJTK6.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig6a.png]]
 **Model A**
 
-![](https://i.imgur.com/2nqKslE.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig6b.png]]
 **Model B**
 
-![](https://i.imgur.com/1eQGyPc.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig6c.png]]
 **Model C**
 
-![](https://i.imgur.com/MqpdvuY.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig6d.png]]
 **Model D**
 
 ***Analysis Type***
