@@ -9,7 +9,7 @@ The results obtained with the FE analysis program OpenSees+GiD are compared with
 
 ***Geometry and Properties***
 
-![](https://i.imgur.com/VoXilay.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig1.png]]
 
 
 ***Material Properties:***
@@ -32,7 +32,7 @@ All the base nodes are fully restrained.
 
 The FE model is presented below:
 
-![](https://i.imgur.com/lEdaxUR.png)
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig12.png]]
 
 ***Analysis Type***
 
