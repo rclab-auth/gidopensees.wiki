@@ -96,8 +96,6 @@ Eigenvalue analysis, static analysis and dynamic time-history analysis (direct i
 ***Results and Comparison***
 
 The most significant results are compared in the table below: 
-
-***Comparison between OpenSees+GiD and SeismoStruct results***
  
 **(A: Eigenvalue Analysis)**
 
