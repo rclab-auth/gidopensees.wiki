@@ -38,8 +38,6 @@ Eigenvalue analysis
 
 The most significant results are compared in the table below: 
 
-***Comparison between OpenSees+GiD and SeismoStruct results***
-
 Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
 -------------------                                | -------------| -------------
 Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 8.183098     | 8.183192
