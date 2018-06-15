@@ -2,7 +2,7 @@
 
 ***Description***
 
-This example describes how to model the partial fixity end releases in OpenSees+GiD. The model consists of a cantilever beam subjected to a uniform load. At the fixed end of the frame element the partial fixity moment (M<sub>z</sub>) and shear (V<sub>y</sub>) springs have been assigned. The vertical tip deflection of the cantilever obtained with the FE analysis program OpenSees+GiD is compared with SeismoStruct calculations. The FE models lie in the X-Y plane. 
+This example describes how to model the partial fixity end releases in GiD+OpenSees. The model consists of a cantilever beam subjected to a uniform load. At the fixed end of the frame element the partial fixity moment (M<sub>z</sub>) and shear (V<sub>y</sub>) springs have been assigned. The vertical tip deflection of the cantilever obtained with the FE analysis program GiD+OpenSees is compared with SeismoStruct calculations. The FE models lie in the X-Y plane. 
 
 ***Geometry and Properties***
 
@@ -38,7 +38,7 @@ Static analysis (with geometric nonlinearities disabled)
 
 The most significant results are compared in the table below: 
 
-Output Parameter                        | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                        | GiD+OpenSees | SeismoStruct 2016
 ------------------                      | -------------| -------------
 U<sub>y,</sub><sub>2</sub> [m]          | -0.02029     | -0.02029
 
