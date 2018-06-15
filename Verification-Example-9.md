@@ -4,7 +4,7 @@
 
 A three-hinged arch is subjected to a pseudo-static vertical load P (displacement) applied to the central joint in order to test static nonlinear analysis with large axial displacements. 
 
-The resulting vertical support reaction at joint 1 obtained with the FE analysis program SeismoStruct is compared with independent results. The model lies in the X-Z plane.
+The resulting vertical support reaction at joint 1 obtained with the FE analysis program GiD+OpenSees is compared with SeismoStruct results. The model lies in the X-Z plane.
 
 ***Geometry and Properties***
 
