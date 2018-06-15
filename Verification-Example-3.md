@@ -2,7 +2,7 @@
 
 ***Description***
 
-This example tests OpenSees+GiD for settlement and rotation of normal supports and spring supports on a portal frame. Four different models have been created. The models are identical, except for the loading and the support condition at joint 4. 
+This example tests GiD+OpenSees for settlement and rotation of normal supports and spring supports on a portal frame. Four different models have been created. The models are identical, except for the loading and the support condition at joint 4. 
 The results obtained with the FE analysis program GiD+OpenSees at specified joints and in each model are compared with Seismostuct results. The FE models lie in the X-Y plane.
 
 ***Geometry and Properties***
