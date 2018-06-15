@@ -4,7 +4,7 @@
 
 A ten bay, nine storey, two dimensional frame structure solved in Bathe and Wilson (1972) is analyzed for the first three eigenvalues. The material and section properties, and the mass per unit length used for all members, as shown below, are consistent with those used in the above-mentioned reference.
 
-The results obtained with the FE analysis program OpenSees+GiD are compared with Seismostruct results. The FE model is in the X-Y plane.
+The results obtained with the FE analysis program GiD+OpenSees are compared with Seismostruct results. The FE model is in the X-Y plane.
 
 ***Geometry and Properties***
 
@@ -38,7 +38,7 @@ Eigenvalue analysis
 
 The most significant results are compared in the table below: 
 
-Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                                   | GiD+OpenSees | SeismoStruct 2016
 -------------------                                | -------------| -------------
 Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 8.183098     | 8.183192
 Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 2.672653     | 2.672618
