@@ -38,9 +38,9 @@ Static analysis (non-variable load).
 
 The most significant results are compared in the table below:
 
-Output Parameter                  | OpenSees+GiD | SeismoStruct 2016
----------------                  | -------------| -------------
-U<sub>y,</sub><sub>1</sub> [kN]  | 15449         | 15556
+Output Parameter                  | GiD+OpenSees | SeismoStruct 2016
+---------------                   | -------------| -------------
+U<sub>y,</sub><sub>1</sub> [kN]   | 15449        | 15556
 
 ##
 
