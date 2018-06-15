@@ -4,7 +4,7 @@
 
 A two-storey, two- bay, three-dimensional frame structure is analyzed for its four natural periods. The structure is doubly symmetric in plan, except that the center of mass at each storey level is eccentric, as shown in the figure below. The entire storey mass is applied at these joints in the X and Y directions only.
  
-The OpenSees+GiD  results are compared with Seismostruct results. The FE model lies in the X-Y-Z space.
+The GiD+OpenSees  results are compared with Seismostruct results. The FE model lies in the X-Y-Z space.
 
 ***Geometry and Properties***
 
@@ -46,7 +46,7 @@ Eigenvalue analysis
 
 The most significant results are compared in the table below: 
 
-Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                                   | GiD+OpenSees | SeismoStruct 2016
 ---------------------                              | -------------| -------------
 Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 0.2495       | 0.2271
 Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 0.2337       | 0.2156
