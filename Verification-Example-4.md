@@ -2,7 +2,7 @@
 
 ***Description***
 
-This example describes how to model the end releases in OpenSees+GiD. Three identical models have been created: they only differ each another for the types of end releases (i.e. Model A has a shear release, Model B an axial release and Model C a moment release). The results obtained with the FE analysis program OpenSees+GiD at specified joints are compared with SeismoStruct. The FE models lie in the X-Y plane.
+This example describes how to model the end releases in GiD+OpenSees. Three identical models have been created: they only differ each another for the types of end releases (i.e. Model A has a shear release, Model B an axial release and Model C a moment release). The results obtained with the FE analysis program GiD+OpenSees at specified joints are compared with SeismoStruct. The FE models lie in the X-Y plane.
 
 ***Geometry and Properties***
 
@@ -53,7 +53,7 @@ Static analysis (with geometric nonlinearities disabled)
 
 The most significant results are compared in the table below: 
 
-Model         | Output Parameter                        | OpenSees+GiD | SeismoStruct 2016
+Model         | Output Parameter                        | GiD+OpenSees | SeismoStruct 2016
 ------------- | --------------------                    | -------------| ---------------
 A             | F<sub>y,</sub><sub>1</sub> [kN]         | 0            | 0
 A             | M<sub>z,</sub><sub>1</sub> [kNm]        | -67.7875     | -67.7875
