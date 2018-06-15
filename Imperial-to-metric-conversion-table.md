@@ -1,6 +1,6 @@
 Imperial Units                   | Metric Units
 -------------                    | ---------------
-1 inch (in or '')                | 0.00254 meters (m)
+1 inch (in or '')                | 0.00254 meter (m)
 1 foot (ft or ')                 | 0.3048 meters (m)
 1 square inch (in<sup>2</sup>)   | 0.0006452 square meters (m<sup>2</sup>)
 1 square foot (ft<sup>2</sup>)   | 0.0929 square meters (m<sup>2</sup>)
