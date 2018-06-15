@@ -6,7 +6,7 @@ A fixed base cantilever column is subjected to a concentrated moment M applied a
 
 Three different models have been built for this example. The models are identical except for the column discretization, which is subdivided into 4, 16 and 64 elements respectively.
 
-The resulting vertical and horizontal displacements of the top of the column and the moment required to have the desired deflected shape obtained with the FE analysis program OpenSees+GiD are compared with SeismoStruct results. The model is in the X-Y plane.
+The resulting vertical and horizontal displacements of the top of the column and the moment required to have the desired deflected shape obtained with the FE analysis program GiD+OpenSees are compared with SeismoStruct results. The model is in the X-Y plane.
 
 ***Geometry and Properties***
 
@@ -59,7 +59,7 @@ Static pushover analysis.
 
 The most significant results are compared in the table below: 
 
-Model         | Output Parameter              | OpenSees+GiD | SeismoStruct 2016
+Model         | Output Parameter              | GiD+OpenSees | SeismoStruct 2016
 ------------- | ---------------               | -------------| ---------------
 A (4 el.)     | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
 A (4 el.)     | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
