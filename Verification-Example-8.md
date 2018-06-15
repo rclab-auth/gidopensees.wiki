@@ -2,7 +2,7 @@
 
 ***Description***
 
-A seven-story, two-dimensional frame is subjected to earthquake loads. After the eigenvalue analysis, a static analysis (with static lateral loads) and a dynamic time-history analysis (with the N-S component of “El Centro”) have been performed. The SeismoStruct results are compared with hand calculations. The FE model lies in the X-Y plane. 
+A seven-story, two-dimensional frame is subjected to earthquake loads. After the eigenvalue analysis, a static analysis (with static lateral loads) and a dynamic time-history analysis (with the N-S component of “El Centro”) have been performed. The GiD+OpenSees results are compared with hand calculations. The FE model lies in the X-Y plane. 
 
 ***Geometry and Properties***
 
@@ -99,7 +99,7 @@ The most significant results are compared in the table below:
  
 **(A: Eigenvalue Analysis)**
 
-Output Parameter                                   | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                                   | GiD+OpenSees | SeismoStruct 2016
 ---------------------                              | -------------| -------------
 Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 1.2732       | 1.2732
 Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 0.4313       | 0.4313
@@ -111,7 +111,7 @@ Period T<sub>7</sub> [sec] (7<sup>th</sup> mode)   | 0.0795       | 0.0795
  
 **(B: Static Analysis)**
 
-Output Parameter                 | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                 | GiD+OpenSees | SeismoStruct 2016
 ---------------                  | -------------| -------------
 U<sub>x,</sub><sub>22</sub> [m]  | 0.0369       | 0.0369
 Axial Force N<sub>1</sub> [kN]   | 311.3        | 311.4
@@ -119,7 +119,7 @@ Moment M<sub>1</sub> [kNm]       | 262.59       | 262.64
  
 **(C: Static Analysis)**
 
-Output Parameter                 | OpenSees+GiD | SeismoStruct 2016
+Output Parameter                 | GiD+OpenSees | SeismoStruct 2016
 ---------------                  | -------------| -------------
 U<sub>x,</sub><sub>22</sub> [m]  | 0.14         | 0.138
 Axial Force N<sub>1</sub> [kN]   | 1171.3       | 1160.9
