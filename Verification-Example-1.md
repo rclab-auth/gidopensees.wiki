@@ -2,7 +2,7 @@
 
 ***Description***
 
-A one-storey, one-bay rigid frame is subjected to a uniform vertical load across the horizontal beam. A model with combined bending and axial deformation has been created for this example. The resulting vertical displacement measured at the center of the horizontal member obtained with the analysis program GiD+OpenSees is compared with hand calculations. The model lies in the X-Y plane.
+A one-storey, one-bay rigid frame is subjected to a uniform vertical load across the horizontal beam. A model with combined bending and axial deformation has been created for this example. The resulting vertical displacement measured at the center of the horizontal member obtained with the analysis program GiD+OpenSees is compared with SeismoStruct results. The model lies in the X-Y plane.
 
 ***Geometry and Properties***
 
