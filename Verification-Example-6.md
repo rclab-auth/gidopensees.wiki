@@ -8,7 +8,7 @@ The results obtained with the FE analysis program GiD+OpenSees are compared with
 
 ***Geometry and Properties***
 
-[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig1.png]]
+[[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig11.png]]
 
 ***Material Properties:***
 
