@@ -8,6 +8,8 @@ The interface currently provides a comprehensive set of **materials and 1D / 2D 
 
 ### You can download the user manual [here](https://github.com/rclab-auth/gidopensees/blob/master/doc/GiD%2BOpenSees_Interface_User_Manual.pdf) 
 
+### You can download the GiD+OpenSees introductory course material from 9th GiD Convention here [here](ftp://www.gidhome.com/pub/GiD_Convention/2018/courses/Module_GiD+OpenSees) 
+
 ---
 
 ### Table of contents
