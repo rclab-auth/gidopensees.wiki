@@ -65,10 +65,10 @@ The most significant results are compared in the table below:
 
 Model         | Output Parameter                   | GiD+OpenSees | SeismoStruct 2016
 ------------- | --------------------               | -------------| ---------------
-A             | F<sub>y,</sub><sub>1</sub> [kN]    | 27.95        | 27.99
-A             | M<sub>z,</sub><sub>1</sub> [kNm]   | -102.24      | -102.39
-B             | F<sub>y,</sub><sub>1</sub> [kN]    | 4.954        | 4.96
-B             | M<sub>z,</sub><sub>1</sub> [kNm]   | 294.49       | 294.88
+A             | F<sub>y,</sub><sub>1</sub> [kN]    | 27.96        | 27.99
+A             | M<sub>z,</sub><sub>1</sub> [kNm]   | -102.29      | -102.39
+B             | F<sub>y,</sub><sub>1</sub> [kN]    | 4.955        | 4.96
+B             | M<sub>z,</sub><sub>1</sub> [kNm]   | 18.125       | 18.13
 C             | F<sub>y,</sub><sub>1</sub> [kN]    | -80.505      | -80.62
 C             | M<sub>z,</sub><sub>1</sub> [kNm]   | 294.49       | 294.88
 D             | M<sub>z,</sub><sub>1</sub> [kNm]   | 53.482       | 53.495
