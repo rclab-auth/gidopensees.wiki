@@ -54,9 +54,9 @@
 - **ZeroLength Elements**
 - **Truss Elements**
 	- Truss
-		- compatible with Standard/Steel/Concrete uniaxial materials/Series/Parallel/InitStress/InitStrain
+		- compatible with Standard / Steel / Concrete uniaxial materials / Series / Parallel / InitStress / InitStrain
 	- Corotational Truss
-		- compatible with Standard/Steel/Concrete uniaxial materials/Series/Parallel/InitStress/InitStrain
+		- compatible with Standard / Steel / Concrete uniaxial materials / Series / Parallel / InitStress / InitStrain
 - **Beam-Column Elements**
 	- Elastic Beam-Column
 		- compatible with nD Elastic Isotropic material
