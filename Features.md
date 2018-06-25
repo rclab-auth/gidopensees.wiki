@@ -90,6 +90,8 @@
 - **Constraints**
 	- Body constraints (equalDOF) on nodes
 	- Body constraints (equalDOF) on line nodes
+	- Rigid link constraints on nodes
+	- Rigid link constraints on line nodes
 	- Rigid diaphragm
 
 ### Loads
@@ -124,9 +126,8 @@
 - **Eigenvalue**
 - **Linear Static**
 - **Nonlinear Static (Pushover)**
-	- Load control
-	- Displacement control
-	- Monotonic or Cyclic
+	- Load control (monotonic)
+	- Displacement control (monotonic / cyclic)
 - **Linear Transient**
 - **Nonlinear Transient**
 	- Uniform ground motion excitation
