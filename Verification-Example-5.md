@@ -28,7 +28,7 @@ Note: An element distributed load equal to 16.41  kN/m is applied on the members
 
 ***Modeling and Loading***
 
-The partial fixity moment and shear springs are modelled by using a link element, which is characterized by a stiffness value k = 94564 kN/m in F<sub>3</sub> and k = 439263 kN-m/rad in M<sub>2</sub> respectively, both with a linear symmetric response curve. The other degrees-of-freedom are considered infinitely stiff.  
+The partial fixity moment and shear springs are modeled by using a link element, which is characterized by a stiffness value k = 94564 kN/m in F<sub>3</sub> and k = 439263 kN-m/rad in M<sub>2</sub> respectively, both with a linear symmetric response curve. The other degrees-of-freedom are considered infinitely stiff.  
 
 The FE model is shown below: 
 
