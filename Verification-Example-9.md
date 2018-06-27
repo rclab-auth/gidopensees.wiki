@@ -40,7 +40,7 @@ The most significant results are compared in the table below:
 
 Output Parameter                  | GiD+OpenSees | SeismoStruct 2016
 ---------------                   | -------------| -------------
-U<sub>y,</sub><sub>1</sub> [kN]   | 15449        | 15556
+R<sub>y,</sub><sub>1</sub> [kN]   | 15468        | 15556
 
 ##
 
