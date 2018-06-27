@@ -1,5 +1,9 @@
 ## Moment/forces releases
 
+**Download [Example 4 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_4%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 This example describes how to model the end releases in GiD+OpenSees. Three identical models have been created: they only differ each another for the types of end releases (i.e. Model A has a shear release, Model B an axial release and Model C a moment release). The results obtained with the FE analysis program GiD+OpenSees at specified joints are compared with SeismoStruct. The FE models lie in the X-Y plane.
