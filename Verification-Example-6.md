@@ -6,7 +6,7 @@
 
 ***Description***
 
-A ten bay, nine storey, two dimensional frame structure solved in Bathe and Wilson (1972) is analyzed for the first three eigenvalues. The material and section properties, and the mass per unit length used for all members, as shown below, are consistent with those used in the above-mentioned reference.
+A ten bay, nine story, two dimensional frame structure solved in Bathe and Wilson (1972) is analyzed for the first three eigenvalues. The material and section properties, and the mass per unit length used for all members, as shown below, are consistent with those used in the above-mentioned reference.
 
 The results obtained with the FE analysis program GiD+OpenSees are compared with Seismostruct results. The FE model is in the X-Y plane.
 
@@ -26,7 +26,7 @@ I = 0.008631 m<sup>4</sup>
 
 ***Modeling and Loading***
 
-The frame objects are modelled through elastic frame elements with specified Mass/Length^3 = 514.81 ton/m3.
+The frame objects are modeled through elastic frame elements with specified Mass/Length^3 = 514.81 ton/m3.
 
 All the base nodes are fully restrained. 
 
