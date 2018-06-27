@@ -1,5 +1,9 @@
 ## Partial fixity end releases
 
+**Download [Example 5 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_5%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 This example describes how to model the partial fixity end releases in GiD+OpenSees. The model consists of a cantilever beam subjected to a uniform load. At the fixed end of the frame element the partial fixity moment (M<sub>z</sub>) and shear (V<sub>y</sub>) springs have been assigned. The vertical tip deflection of the cantilever obtained with the FE analysis program GiD+OpenSees is compared with SeismoStruct calculations. The FE models lie in the X-Y plane. 
