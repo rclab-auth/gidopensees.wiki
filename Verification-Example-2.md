@@ -30,10 +30,10 @@ Global uniform distributed load on frame element 3, plus concentrated load on jo
 •	**Load Case 3 :** 
 Concentrated load on frame element 2 (it has been decomposed in a vertical and a horizontal component, so they are applied as permanent loads in terms of forces in the X and Y directions respectively, F<sub>x</sub> = 40.032 kN and F<sub>z</sub> = -53.376 kN)
 
-•	**Load Case 4 :** Distributed gravity load 23.249 kN/m on frame element 2 (it has been applied as distributed load on the element local x and y directions respectively, F<sub>x</sub> = -23.349·cosφ = -14.009 kN/m and F<sub>y</sub> = -23.349·sinφ =-18.679 kN/m). Element angle φ = arctan(1.83/2.44) = 36.9°
+•	**Load Case 4 :** Distributed gravity load (global Y axis) 23.249 kN/m on frame element 2, applied as distributed load on the element local x and y axes, F<sub>x</sub> = -23.349·cosφ = -14.009 kN/m and F<sub>y</sub> = -23.349·sinφ =-18.679 kN/m, respectively. Element angle φ = arctan(1.83/2.44) = 36.9°
 
 •	**Load Case 5 :** 
-Distributed horizontal load 29.186 kN/m on element 1, applied in the element local y axis. Distributed horizontal load -29.186 kN/m on element 2, applied directly in the element local y axis. 
+Distributed horizontal load 29.186 kN/m on frame element 1 (global X axis), applied on the element local y axis. Distributed horizontal load -29.186 kN/m applied on frame element 2 local y axis. 
 
 The FE models are shown below:
 
