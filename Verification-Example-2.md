@@ -21,18 +21,18 @@ I = 7.1925e-4 m<sup>4</sup>
 
 ***Modeling and Loading***
 
-•	**Load Case 1:**
+•	**Load Case 1 :**
 Global uniform distributed load on frame element 3, plus concentrated load on joint 4 (the uniform distributed load is inserted as element permanent load in the Y direction (F<sub>y</sub>= -26.27 kN/m), the concentrated load is applied as permanent load in terms of forces in the Y direction (F<sub>y</sub> = -44.48 kN)
 
-•	**Load Case 2:**
+•	**Load Case 2 :**
  Global joint force and joint moment at joint 2 (force and moment are applied as permanent loads, in terms of forces (F<sub>y</sub> = -76.51 kN) and moments (M<sub>z</sub> = 73.75 kNm) in the Y and RZ directions respectively)
 
-•	**Load Case 3:** 
+•	**Load Case 3 :** 
 Concentrated load on frame element 2 (it has been decomposed in a vertical and a horizontal component, so they are applied as permanent loads in terms of forces in the X and Y directions respectively, F<sub>x</sub> = 40.032 kN and F<sub>z</sub> = -53.376 kN)
 
-•	**Load Case 4:** Distributed gravity load 23.249 kN/m on frame element 2 (it has been applied as distributed load on the element local x and y directions respectively, F<sub>x</sub> = -23.349·cosφ = -14.009 kN/m and F<sub>y</sub> = -23.349·sinφ =-18.679 kN/m). Element angle φ = arctan(1.83/2.44) = 36.9°
+•	**Load Case 4 :** Distributed gravity load 23.249 kN/m on frame element 2 (it has been applied as distributed load on the element local x and y directions respectively, F<sub>x</sub> = -23.349·cosφ = -14.009 kN/m and F<sub>y</sub> = -23.349·sinφ =-18.679 kN/m). Element angle φ = arctan(1.83/2.44) = 36.9°
 
-•	**Load Case 5:** 
+•	**Load Case 5 :** 
 Distributed horizontal load 29.186 kN/m on element 1, applied in the element local y axis. Distributed horizontal load -29.186 kN/m on element 2, applied directly in the element local y axis. 
 
 The FE models are shown below:
