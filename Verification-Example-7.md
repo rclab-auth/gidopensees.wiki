@@ -6,7 +6,7 @@
 
 ***Description***
 
-A two-storey, two- bay, three-dimensional frame structure is analyzed for its four natural periods. The structure is doubly symmetric in plan, except that the center of mass at each storey level is eccentric, as shown in the figure below. The entire storey mass is applied at these joints in the X and Y directions only.
+A two-story, two- bay, three-dimensional frame structure is analyzed for its four natural periods. The structure is doubly symmetric in plan, except that the center of mass at each story level is eccentric, as shown in the figure below. The entire story mass is applied at these joints in the X and Y directions only.
  
 The GiD+OpenSees  results are compared with Seismostruct results. The FE model lies in the X-Y-Z space.
 
