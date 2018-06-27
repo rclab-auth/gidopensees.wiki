@@ -1,5 +1,9 @@
 ## Two-dimensional frame with static and dynamic loads
 
+**Download [Example 8 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_8%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 A seven-story, two-dimensional frame is subjected to earthquake loads. After the eigenvalue analysis, a static analysis (with static lateral loads) and a dynamic time-history analysis (with the N-S component of “El Centro”) have been performed. The GiD+OpenSees results are compared with SeismoStruct results. The FE model lies in the X-Y plane. 
