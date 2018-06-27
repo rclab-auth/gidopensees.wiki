@@ -7,12 +7,12 @@ Imperial Units                   | Metric Units
 1 in<sup>4</sup>                 | 4.1623e-7 m<sup>4</sup>
 1 ft<sup>4</sup>                 | 0.008631 m<sup>4</sup>
 1 kilopound (kip)                | 4.448 kilonewton (kN)
-1 kip-in                         | 0.11298 kN-m
+1 kip-in                         | 0.11298 kNm
 1 kip-sec<sup>2</sup>/in         | 175.118 tonnes (ton)
 1 kip-sec<sup>2</sup>/ft         | 14.5932 tonnes (ton)
 1 kip/in                         | 175.118 kN/m
 1 kip/ft                         | 14.5932 kN/m
-1 kip-in/rad                     | 0.11298 kN-m/rad
+1 kip-in/rad                     | 0.11298 kNm/rad
 1 kip/in<sup>2</sup>             | 0.0068944 GPa
 1 kip/ft<sup>2</sup>             | 4.7878e-5 GPa
 
