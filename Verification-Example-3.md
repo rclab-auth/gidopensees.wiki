@@ -1,5 +1,9 @@
 ## Displacement loading
 
+**Download [Example 3 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_3%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 This example tests GiD+OpenSees for settlement and rotation of normal supports and spring supports on a portal frame. Four different models have been created. The models are identical, except for the loading and the support condition at joint 4. 
