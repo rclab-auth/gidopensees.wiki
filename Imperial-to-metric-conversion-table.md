@@ -32,9 +32,9 @@ Metric Units                     | Imperial Units
 1 tonne (ton)                    | 6.852e-2 kip-sec<sup>2</sup>/ft
 1 kN/m                           | 5.71e-3 kip/in
 1 kN/m                           | 6.852e-2 kip/ft   
-1 kip-in/rad                     | 8.8511 kip-in/rad   
-1 kip/in<sup>2</sup>             | 145.05 kip/in<sup>2</sup> 
-1 kip/ft<sup>2</sup>             | 20886.42 kip/ft<sup>2</sup>  
+1 kNm/rad                        | 8.8511 kip-in/rad   
+1 GPa                            | 145.05 kip/in<sup>2</sup> 
+1 GPa                            | 20886.42 kip/ft<sup>2</sup>  
 
 ##
 
