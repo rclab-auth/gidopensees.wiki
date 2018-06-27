@@ -28,13 +28,13 @@ The members have a rectangular solid section (rss) that employs the elastic mate
  
 Three different models have been considered:
 
-•	**Model A:** Shear release 
+• **Model A :** Shear release 
 
-•	**Model B:** Axial release 
+• **Model B :** Axial release 
 
-•	**Model C:** Moment release
+• **Model C :** Moment release
 
-The end releases defined in models, are modelled by using a link element.  
+The end releases defined in models, are modeled by using a link element.  
 
 Node 1 is fully restrained, whereas node 4 is restrained in Y, Z, RX and RY. 
 
