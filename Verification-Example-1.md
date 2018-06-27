@@ -1,4 +1,4 @@
-## Bending and axial deformations of a rigid frame
+## Bending and axial deformation of a rigid frame
 
 **Download [Example 1 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_1%20(v2.5.5).zip)**
 
@@ -6,7 +6,7 @@
 
 ***Description***
 
-A one-storey, one-bay rigid frame is subjected to a uniform vertical load across the horizontal beam. A model with combined bending and axial deformation has been created for this example. The resulting vertical displacement measured at the center of the horizontal member obtained with the analysis program GiD+OpenSees is compared with SeismoStruct results. The model lies in the X-Y plane.
+An one-story, one-bay rigid frame is subjected to a uniform vertical load along the horizontal beam. A model with combined bending and axial deformation has been created for this example. The resulting vertical displacement measured at the center of the horizontal member obtained from the analysis program GiD+OpenSees is compared with SeismoStruct results. The model lies in the X-Y plane.
 
 ***Geometry and Properties***
 
