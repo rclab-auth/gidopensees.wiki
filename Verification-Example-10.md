@@ -30,11 +30,11 @@ J= 6.285e-8 m<sup>4</sup>
 
 Three different models with different frame discretization are considered: 
 
-•	**Model A:** 4 elements 
+•	**Model Mesh 1:** 4 elements 
 
-•	**Model B:** 16 elements 
+•	**Model Mesh 2:** 16 elements 
 
-•	**Model C:** 64 elements
+•	**Model Mesh 3:** 64 elements
 
 Moment M is defined as an incremental load in terms of rotations at joint 2 in RY direction with a value of 3.14 (π). 
 
@@ -43,13 +43,13 @@ The base node is fully restrained.
 The FE model is presented below:
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21a.png]]
-**Model A (4 elements)**
+**Model Mesh 1 (4 elements)**
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21b.png]]
-**Model B (16 elements)**
+**Model Mesh 2 (16 elements)**
 
 [[https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/img/fig21c.png]]
-**Model C (64 elements)**
+**Model Mesh 3 (64 elements)**
 
 ***Analysis Type***
 
@@ -61,15 +61,15 @@ The most significant results are compared in the table below:
 
 Model         | Output Parameter              | GiD+OpenSees | SeismoStruct 2016
 ------------- | ---------------               | -------------| ---------------
-A (4 el.)     | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
-A (4 el.)     | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
-A (4 el.)     | Moment [kNm]                  | 1163         | 1163
-B (16 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62        | 1.659
-B (16 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
-B (16 el.)    | Moment [kNm]                  | 1163         | 1163
-C (64 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62         | 1.659
-C (64 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
-C (64 el.)    | Moment [kNm]                  | 1163         | 1163
+Mesh 1 (4 el.)     | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
+Mesh 1 (4 el.)     | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
+Mesh 1 (4 el.)     | Moment [kNm]                  | 1163         | 1163
+Mesh 2 (16 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62        | 1.659
+Mesh 2 (16 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
+Mesh 2 (16 el.)    | Moment [kNm]                  | 1163         | 1163
+Mesh 3 (64 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62         | 1.659
+Mesh 3 (64 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
+Mesh 3 (64 el.)    | Moment [kNm]                  | 1163         | 1163
 
 ##
 
