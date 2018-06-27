@@ -21,4 +21,4 @@ The interface currently provides a comprehensive set of **materials and 1D / 2D 
 - [Examples](./Examples) - Various examples and video tutorials
 - [Verification](./Verification) - Verification examples and comparisons with other software
 
-##
+---
