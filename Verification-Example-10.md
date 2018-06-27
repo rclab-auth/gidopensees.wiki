@@ -64,7 +64,7 @@ Model         | Output Parameter              | GiD+OpenSees | SeismoStruct 2016
 A (4 el.)     | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
 A (4 el.)     | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
 A (4 el.)     | Moment [kNm]                  | 1163         | 1163
-B (16 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.659        | 1.659
+B (16 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62        | 1.659
 B (16 el.)    | U<sub>y,</sub><sub>2</sub> [m]| -2.54        | -2.54
 B (16 el.)    | Moment [kNm]                  | 1163         | 1163
 C (64 el.)    | U<sub>x,</sub><sub>2</sub> [m]| 1.62         | 1.659
