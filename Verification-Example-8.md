@@ -117,7 +117,7 @@ U<sub>x,</sub><sub>22</sub> [m]  | 0.0369       | 0.0369
 Axial Force N<sub>1</sub> [kN]   | 311.3        | 311.4
 Moment M<sub>1</sub> [kNm]       | 262.59       | 262.64
  
-**(C: Static Analysis)**
+**(C: Dynamic Analysis)**
 
 Output Parameter                 | GiD+OpenSees | SeismoStruct 2016
 ---------------                  | -------------| -------------
