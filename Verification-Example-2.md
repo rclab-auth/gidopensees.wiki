@@ -66,7 +66,7 @@ Case 1            | U<sub>y,</sub><sub>3</sub> [m]   | 0.001518     | 0.001599
 Case 2            | U<sub>y,</sub><sub>3</sub> [m]   | 0.001517     | 0.001599
 Case 3            | U<sub>x,</sub><sub>2</sub> [m]   | 0.000189     | 0.000171
 Case 4            | U<sub>y,</sub><sub>3</sub> [m]   | -0.007686    | -0.007526
-Case 5            | U<sub>x,</sub><sub>2</sub> [m]   | 0.005984     | 0.007137
+Case 5            | U<sub>x,</sub><sub>2</sub> [m]   | 0.008005     | 0.0079375
 
 ##
 
