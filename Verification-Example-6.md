@@ -1,5 +1,9 @@
 ## Bathe and Wilson eigenvalue problem
 
+**Download [Example 6 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_6%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 A ten bay, nine storey, two dimensional frame structure solved in Bathe and Wilson (1972) is analyzed for the first three eigenvalues. The material and section properties, and the mass per unit length used for all members, as shown below, are consistent with those used in the above-mentioned reference.
