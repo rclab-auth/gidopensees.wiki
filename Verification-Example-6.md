@@ -40,9 +40,9 @@ The most significant results are compared in the table below:
 
 Output Parameter                                   | GiD+OpenSees | SeismoStruct 2016
 -------------------                                | -------------| -------------
-Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 8.183098     | 8.183192
-Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 2.672653     | 2.672618
-Period T<sub>3</sub> [sec] (3<sup>rd</sup> mode)   | 1.543156     | 1.541584
+Period T<sub>1</sub> [sec] (1<sup>st</sup> mode)   | 8.181248     | 8.183192
+Period T<sub>2</sub> [sec] (2<sup>nd</sup> mode)   | 2.667342     | 2.672618
+Period T<sub>3</sub> [sec] (3<sup>rd</sup> mode)   | 1.534690     | 1.541584
 
 ##
 
