@@ -30,10 +30,10 @@ Global uniform distributed load on frame element 3, plus concentrated load on jo
 •	**Load Case 3:** 
 Concentrated load on frame element 2 (it has been decomposed in a vertical and a horizontal component, so they are applied as permanent loads in terms of forces in the X and Y directions respectively, F<sub>x</sub> = 40.032 kN and F<sub>z</sub> = -53.376 kN)
 
-•	**Load Case 4:** Uniformly distributed projected load on frame element 2 (it has been applied on the full element length as element permanent load in the Y direction, F<sub>y</sub> = -23.349 kN/m)
+•	**Load Case 4:** Distributed gravity load 23.249 kN/m on frame element 2 (it has been applied as distributed load on the element local x and y directions respectively, F<sub>x</sub> = -23.349·cosφ = -14.009 kN/m and F<sub>y</sub> = -23.349·sinφ =-18.679 kN/m). Element angle φ = arctan(1.83/2.44) = 36.9°
 
 •	**Load Case 5:** 
-Uniformly distributed load on frame elements 1 and 2 in frame local direction (in element 1 the frame local direction coincide with the global X axis, so it is applied as element load in terms of forces in the X direction (F<sub>x</sub> = 29.186 kN/m), the load on frame element 2 has been decomposed in a vertical and a horizontal component, so they are applied as element loads in terms of forces in the X and Z directions respectively, F<sub>x</sub> =17.512 kN/m and F<sub>z</sub> = -23.349 kN/m).
+Distributed horizontal load 29.186 kN/m on element 1, applied in the element local y axis. Distributed horizontal load -29.186 kN/m on element 2, applied directly in the element local y axis. 
 
 The FE models are shown below:
 
@@ -65,7 +65,7 @@ Load Case         | Output Parameter                 | GiD+OpenSees | SeismoStru
 Case 1            | U<sub>y,</sub><sub>3</sub> [m]   | 0.001518     | 0.001599
 Case 2            | U<sub>y,</sub><sub>3</sub> [m]   | 0.001517     | 0.001599
 Case 3            | U<sub>x,</sub><sub>2</sub> [m]   | 0.000189     | 0.000171
-Case 4            | U<sub>y,</sub><sub>3</sub> [m]   | -0.008489    | -0.007526
+Case 4            | U<sub>y,</sub><sub>3</sub> [m]   | -0.007686    | -0.007526
 Case 5            | U<sub>x,</sub><sub>2</sub> [m]   | 0.005984     | 0.007137
 
 ##
