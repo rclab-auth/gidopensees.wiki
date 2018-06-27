@@ -1,5 +1,9 @@
 ## Eigenvalue analysis of a 3D frame with rigid floor diaphragm
 
+**Download [Example 7 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_7%20(v2.5.5).zip)**
+
+##
+
 ***Description***
 
 A two-storey, two- bay, three-dimensional frame structure is analyzed for its four natural periods. The structure is doubly symmetric in plan, except that the center of mass at each storey level is eccentric, as shown in the figure below. The entire storey mass is applied at these joints in the X and Y directions only.
