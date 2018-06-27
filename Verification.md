@@ -8,7 +8,7 @@
 
 ### Table of Contents
 
-- [Example 1 – Bending and axial deformations of a rigid frame](./Verification-Example-1)
+- [Example 1 – Bending and axial deformation of a rigid frame](./Verification-Example-1)
 - [Example 2 – General loading (load cases 1,2,3,4,5)](./Verification-Example-2)
 - [Example 3 – Displacement loading (models A,B,C,D)](./Verification-Example-3)
 - [Example 4 – Moment/forces releases (models A,B,C)](./Verification-Example-4)
