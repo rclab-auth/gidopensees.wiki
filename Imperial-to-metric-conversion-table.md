@@ -16,6 +16,8 @@ Imperial Units                   | Metric Units
 1 kip/in<sup>2</sup>             | 0.0068944 GPa
 1 kip/ft<sup>2</sup>             | 4.7878e-5 GPa
 
+##
+
 Metric Units                     | Imperial Units
 -------------                    | ---------------
 1 meter (m)                      | 39.37 inches (in or '') 
