@@ -34,11 +34,11 @@ J= 6.285e-8 m<sup>4</sup>
 
 Three different models with different frame discretization are considered: 
 
-•	**Model Mesh 1:** 4 elements 
+• **Model Mesh 1 :** 4 elements 
 
-•	**Model Mesh 2:** 16 elements 
+• **Model Mesh 2 :** 16 elements 
 
-•	**Model Mesh 3:** 64 elements
+• **Model Mesh 3 :** 64 elements
 
 Moment M is defined as an incremental load in terms of rotations at joint 2 in RY direction with a value of 3.14 (π). 
 
