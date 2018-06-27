@@ -64,11 +64,11 @@ I=2.131e-3 m<sup>4</sup>
 
 Three different models are considered (one for each analysis): 
 
-(i)	    Model A for eigenvalue analysis, 
+(i) Model A for eigenvalue analysis, 
 
-(ii)	Model B for static analysis and 
+(ii) Model B for static analysis and 
 
-(iii)	Model C for dynamic time-history analysis.
+(iii) Model C for dynamic time-history analysis.
 
 A lumped mass of 85.814ton is applied in the X direction at joints 5, 8, 11, 14, 17, 20 and 23. 
 
