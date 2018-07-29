@@ -20,7 +20,7 @@ The interface currently provides a comprehensive set of **materials and 1D / 2D 
 
 - [Getting Started](./Getting-Started) - Start using the GiD+OpenSees Interface
 - [Features](./Features) - What is included in the latest version
-- [Verification](./Verification) - Verification examples and comparisons with other software
 - [Examples](./Examples) - Various examples and video tutorials
+- [Verification](./Verification) - Verification examples and comparisons with other software
 
 ---
