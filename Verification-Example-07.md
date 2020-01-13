@@ -1,6 +1,6 @@
 ## Eigenvalue analysis of a 3D frame with rigid floor diaphragm
 
-**Download [Example 7 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_7%20(v2.5.5).zip)**
+**Download [Example 7 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_07%20(v2.7.0).zip)**
 
 ##
 
