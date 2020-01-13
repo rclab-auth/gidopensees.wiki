@@ -1,6 +1,6 @@
 ## Bending and axial deformation of a rigid frame
 
-**Download [Example 1 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_1%20(v2.5.5).zip)**
+**Download [Example 1 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_01%20(v2.7.0).zip)**
 
 ##
 
