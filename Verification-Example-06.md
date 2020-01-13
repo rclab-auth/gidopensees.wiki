@@ -1,6 +1,6 @@
 ## Bathe and Wilson eigenvalue problem
 
-**Download [Example 6 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_6%20(v2.5.5).zip)**
+**Download [Example 6 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_06%20(v2.7.0).zip)**
 
 ##
 
