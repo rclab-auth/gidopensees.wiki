@@ -1,6 +1,6 @@
 ## Moment/forces releases
 
-**Download [Example 4 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_4%20(v2.5.5).zip)**
+**Download [Example 4 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_04%20(v2.7.0).zip)**
 
 ##
 
