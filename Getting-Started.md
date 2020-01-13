@@ -4,9 +4,7 @@ You can follow these simple steps to start working with GiD+OpenSees Interface :
 
 ### Installation
 
-- Download [OpenSees](http://opensees.berkeley.edu/OpenSees/user/download.php) and the associated [tcl/tk](http://downloads.activestate.com/ActiveTcl/releases/) framework. Install tcl framework and copy **OpenSees.exe** in any folder (recommended : C:\OpenSees).
-
-Please note that GiD+OpenSees Interface **requires the full tcl/tk framework to run properly**. If you are using the latest version of OpenSees, please install **ActiveTcl 8.6** first, delete any tcl/tk files in the OpenSees folder and keep **only the OpenSees executable**.
+- Download [OpenSees](http://opensees.berkeley.edu/OpenSees/user/download.php) and the associated [tcl/tk](http://downloads.activestate.com/ActiveTcl/releases/) framework. Install tcl framework and copy **OpenSees.exe** in any folder (recommended : C:\OpenSees). Please note that GiD+OpenSees Interface **requires the full tcl/tk framework to run properly**. If you are using the latest version of OpenSees, please install **ActiveTcl 8.6** first, delete any tcl/tk files in the OpenSees folder and keep **only the OpenSees executable**.
 
 - Download [GiD](http://www.gidhome.com/download/) and install. Run and select Evaluation version (max 1010 nodes).
 
