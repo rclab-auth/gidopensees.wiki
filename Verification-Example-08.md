@@ -1,6 +1,6 @@
 ## Two-dimensional frame with static and dynamic loads
 
-**Download [Example 8 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_8%20(v2.5.5).zip)**
+**Download [Example 8 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_08%20(v2.7.0).zip)**
 
 ##
 
