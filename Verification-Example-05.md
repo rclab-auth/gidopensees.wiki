@@ -1,6 +1,6 @@
 ## Partial fixity end releases
 
-**Download [Example 5 model (v2.5.5)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_5%20(v2.5.5).zip)**
+**Download [Example 5 model (v2.7.0)](https://github.com/rclab-auth/gidopensees/blob/master/wiki/verification/examples/Example_05%20(v2.7.0).zip)**
 
 ##
 
