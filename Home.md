@@ -12,7 +12,7 @@ The interface currently provides a comprehensive set of **materials and 1D / 2D 
 
 - **Download the [user manual](https://github.com/rclab-auth/gidopensees/blob/master/doc/GiD%2BOpenSees_Interface_User_Manual.pdf)**
 
-- **Download the introductory course [notes](https://github.com/rclab-auth/gidopensees/blob/master/course/GiD+OpenSees%2BInterface%2B-%2BAn Introductory%2BCourse.pdf)** and models **[A](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BA%2B-%2BPlane%2BTruss%2B(v2.7.0).zip)**,**[B1](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BB1%2B-%2BPlane%2BFrame%2B-%2BDynamic%2BAnalysis%2B(v2.7.0).zip)** and **[B2](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BB2%2B-%2BPlane%2BFrame%2Bon%2BElastic%2BSoil%2B-%2BDynamic%2BAnalysis%2B(v2.7.0).zip)**
+- **Download the introductory course [notes](https://github.com/rclab-auth/gidopensees/blob/master/course/GiD+OpenSees%2BInterface%2B-%2BAn%2BIntroductory%2BCourse.pdf)** and models **[A](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BA%2B-%2BPlane%2BTruss%2B(v2.7.0).zip)** ,**[B1](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BB1%2B-%2BPlane%2BFrame%2B-%2BDynamic%2BAnalysis%2B(v2.7.0).zip)** and **[B2](https://github.com/rclab-auth/gidopensees/blob/master/course/Example%2BB2%2B-%2BPlane%2BFrame%2Bon%2BElastic%2BSoil%2B-%2BDynamic%2BAnalysis%2B(v2.7.0).zip)**
 
 ---
 
