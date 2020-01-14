@@ -12,7 +12,7 @@ The interface currently provides a comprehensive set of **materials and 1D / 2D 
 
 - **Download the [user manual](https://github.com/rclab-auth/gidopensees/blob/master/doc/GiD%2BOpenSees_Interface_User_Manual.pdf)**
 
-- **Download the introductory course [notes](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/GiD%2BOpenSees%20Interface%20-%20An%20Introductory%20Course.pdf)** and models **[A](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20A%20-%20Plane%20Truss%20(v2.7.0).zip)** ,**[B1](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20B1%20-%20Plane%20Frame%20-%20Dynamic%20Analysis%20(v2.7.0).zip)** and **[B2](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20B2%20-%20Plane%20Frame%20on%20Elastic%20Soil%20-%20Dynamic%20Analysis%20(v2.7.0).zip)**
+- **Download the introductory course [notes](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/GiD%2BOpenSees%20Interface%20-%20An%20Introductory%20Course.pdf)** and models **[A](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20A%20-%20Plane%20Truss%20(v2.7.0).zip)** ,**[B1](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20B1%20-%20Plane%20Frame%20-%20Dynamic%20Analysis%20(v2.7.0).zip)** and **[B2](https://github.com/rclab-auth/gidopensees/blob/master/wiki/course/Example%20B2%20-%20Plane%20Frame%20on%20Elastic%20Soil%20-%20Dynamic%20Analysis%20(v2.7.0).zip)** (v2.7.0)
 
 ---
 
